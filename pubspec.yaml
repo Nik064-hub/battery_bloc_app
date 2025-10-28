@@ -1,0 +1,22 @@
+
+name: battery_bloc_app
+description: App Flutter con BLoC para monitorear el nivel de batería en tiempo real usando battery_plus.
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.0.0
+  battery_plus: ^6.2.0
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
